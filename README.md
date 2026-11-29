@@ -62,6 +62,3 @@
 </p>
 
 ---
-
-### 🎮 Game Dev Spirit
-> “Code. Create. Play. Repeat.”
