@@ -15,7 +15,7 @@
 - I write articles about **game development** on [**LinkedIn**](https://www.linkedin.com/in/seraj-abu-eisha-4099682aa/)  
 - Reach me at **serajabueisha@gmail.com**  
 - I’m an **INFP** personality type  
-- Skills: ASP.NET/ 3D/ Pixel art/ Unity Game dev/ 
+- Skills: ASP.NET/ 3D/ Pixel art/ Unity Game dev/ Figma
 ---
 
 ### 🌐 Connect with Me
