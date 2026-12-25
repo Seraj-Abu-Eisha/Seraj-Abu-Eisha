@@ -13,10 +13,9 @@
 - Also developing **[Switch/Shadows](https://eastdesert.itch.io/switch)**  
 - Check all my projects on [**LinkedIn**](https://www.linkedin.com/in/seraj-abu-eisha-4099682aa/)  
 - I write articles about **game development** on [**LinkedIn**](https://www.linkedin.com/in/seraj-abu-eisha-4099682aa/)  
-- Ask me about **Unity & Game Development**  
 - Reach me at **serajabueisha@gmail.com**  
 - I’m an **INFP** personality type  
-
+- Skills: ASP.NET/ 3D/ Pixel art/ Unity Game dev/ 
 ---
 
 ### 🌐 Connect with Me
